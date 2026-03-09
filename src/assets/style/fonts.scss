@@ -1,0 +1,41 @@
+/* Font Import Setup */
+@font-face {
+    font-family: "f1";
+    src: url("../fonts/Poppins-Light.ttf");
+}
+
+@font-face {
+    font-family: "f2";
+    src: url("../fonts/Poppins-Medium.ttf");
+}
+
+@font-face {
+    font-family: "f3";
+    src: url("../fonts/Poppins-SemiBold.ttf");
+}
+
+@font-face {
+    font-family: "f4";
+    src: url("../fonts/Poppins-Bold.ttf");
+}
+
+/* Global Font */
+body {
+    font-family: "f2", sans-serif;
+}
+
+/* Use f1, f2, f3, f4 directly */
+.f1 { font-family: "f1" !important }
+.f2 { font-family: "f2" !important }
+.f3 { font-family: "f3" !important }
+.f4 { font-family: "f4" !important }
+
+/* Font Size Utilities */
+.fs-10 { font-size: 10px !important }
+.fs-12 { font-size: 12px !important }
+.fs-14 { font-size: 14px !important }
+.fs-16 { font-size: 16px !important }
+.fs-18 { font-size: 18px !important }
+.fs-20 { font-size: 20px !important }
+.fs-22 { font-size: 22px !important }
+.fs-24 { font-size: 24px !important }

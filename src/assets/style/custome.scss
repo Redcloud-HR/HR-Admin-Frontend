@@ -1,0 +1,107 @@
+@import "./fonts.scss";
+@import "./color.scss";
+@import "./heights.scss";
+@import "./widths.scss";
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: "Open Sans", sans-serif !important;
+  overflow-x: hidden;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Open Sans", sans-serif !important;
+}
+
+/* Common Display Utilities */
+.d-flex { display: flex !important; }
+.d-inline { display: inline !important; }
+.d-block { display: block !important; }
+
+/* Text Alignment */
+.text-justify { text-align: justify !important; }
+.text-center { text-align: center !important; }
+
+/* Flex Alignment Shortcuts (AS = Align Start | AC = Align Center | AE = Align End) */
+.as-jc { align-items: flex-start; justify-content: center; }
+.as-js { align-items: flex-start; justify-content: flex-start; }
+.as-jb { align-items: flex-start; justify-content: space-between; }
+.as-je { align-items: flex-start; justify-content: flex-end; }
+
+.ac-jc { align-items: center; justify-content: center; }
+.ac-js { align-items: center; justify-content: flex-start; }
+.ac-jb { align-items: center; justify-content: space-between; }
+.ac-je { align-items: center; justify-content: flex-end; }
+
+.ae-jc { align-items: flex-end; justify-content: center; }
+.ae-js { align-items: flex-end; justify-content: flex-start; }
+.ae-jb { align-items: flex-end; justify-content: space-between; }
+.ae-je { align-items: flex-end; justify-content: flex-end; }
+
+/* Cursor */
+.pointer { cursor: pointer; }
+
+/* Smooth Scrollbar */
+::-webkit-scrollbar {
+  width: 0px;
+  height: 4px;
+  background: transparent;
+}
+
+/* Input Autofill Fix */
+input:-internal-autofill-selected {
+  background-color: transparent !important;
+  color: $primary !important;
+}
+
+/* File Upload Button Hide */
+.custom-file-input::-webkit-file-upload-button {
+  visibility: hidden;
+}
+
+
+.table-responsive::-webkit-scrollbar{
+    width: 0px !important;
+    height: 10px !important;
+    color: #fff;
+    margin: 2px 0px;
+}
+
+.table-responsive::-webkit-scrollbar{
+    width: 0px;
+    height: 8px;
+    color: #fff;
+}
+
+.scroller{
+    ::-webkit-scrollbar{
+        width: 0px !important;
+        height: 0px !important;
+        color: $primary;
+    }
+}
+::-webkit-scrollbar{
+    width: 0px;
+    height: 2px;
+    color: $primary;
+}
+input:-internal-autofill-selected {
+    color: transparent;
+    background-color: -internal-ligh-dark(
+        rgb(232, 240, 254),
+        rgba(70 , 90 , 126 , 0.4)
+          ) !important;
+
+        color: fieldtext !important;
+}
+
+.custom-file-input::-webkit-file-upload-button{
+    visibility: hidden;
+}

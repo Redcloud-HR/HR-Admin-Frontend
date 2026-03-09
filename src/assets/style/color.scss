@@ -1,0 +1,52 @@
+// 🔹 Primary Colors
+$primary: #14532d;;
+$primary1: #28a745;
+$primary2: #0ea300;
+$primary3: #66b3ff;
+
+// 🔸 Semantic Colors
+$secondary: #6c757d;
+$success: #28a745;
+$danger: #dc3545;
+$warning: #ffc107;
+
+// ⚫ Neutral / UI Colors
+$dark: #343a40;
+$light: #f8f9fa;
+$text-color: #222222;
+
+// TEXT COLOR UTILITIES
+.text-primary     { color: $primary !important; }
+.text-primary-1   { color: $primary1 !important; }
+.text-primary-2   { color: $primary2 !important; }
+.text-primary-3   { color: $primary3 !important; }
+
+.text-secondary   { color: $secondary !important; }
+.text-success     { color: $success !important; }
+.text-danger      { color: $danger !important; }
+.text-warning     { color: $warning !important; }
+.text-dark        { color: $dark !important; }
+.text-light       { color: $light !important; }
+.text-base        { color: $text-color !important; }
+
+// BACKGROUND UTILITIES
+.bg-primary     { background-color: $primary !important; }
+.bg-primary-1   { background-color: $primary1 !important; }
+.bg-primary-2   { background-color: $primary2 !important; }
+.bg-primary-3   { background-color: $primary3 !important; }
+
+.bg-secondary   { background-color: $secondary !important; }
+.bg-success     { background-color: $success !important; }
+.bg-danger      { background-color: $danger !important; }
+.bg-warning     { background-color: $warning !important; }
+.bg-dark        { background-color: $dark !important; }
+.bg-light       { background-color: $light !important; }
+
+// BORDER UTILITIES
+.border-primary   { border-color: $primary !important; }
+.border-secondary { border-color: $secondary !important; }
+.border-success   { border-color: $success !important; }
+.border-danger    { border-color: $danger !important; }
+.border-warning   { border-color: $warning !important; }
+.border-dark      { border-color: $dark !important; }
+.border-light     { border-color: $light !important; }
