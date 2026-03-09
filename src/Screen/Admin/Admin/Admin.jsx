@@ -14,8 +14,6 @@ const Admin = () => {
     const [loading, setLoading] = useState(false);
     const role = localStorage.getItem("role");
 
-
-    // ✅ Fetch Admins
     useEffect(() => {
         fetchAdmins();
     }, []);
